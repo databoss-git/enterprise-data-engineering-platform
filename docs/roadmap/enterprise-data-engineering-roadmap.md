@@ -52,6 +52,16 @@ Project ini mensimulasikan kebutuhan data platform perusahaan B2B SaaS dan omnic
 
 # 3. Development Roadmap
 
+## Project Progress Legend
+
+| Status | Kapan digunakan |
+|---|---|
+| Not Started | Belum dikerjakan |
+| In Progress | Sedang dikerjakan |
+| Completed | Semua kriteria fase terpenuhi |
+
+---
+
 ## V0.1.0 — Initial Repository Scaffold
 
 **Status: Completed**
@@ -68,7 +78,7 @@ Menyiapkan struktur repository dan dokumentasi awal.
 - [x] Menambahkan dokumentasi roadmap.
 - [x] Melakukan initial Git commit.
 - [x] Push initial repository ke GitHub.
-- [ ] Membuat development branch.
+- [x] Membuat development branch.
 
 ### Deliverables
 - Initial repository.

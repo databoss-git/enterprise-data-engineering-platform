@@ -7,6 +7,12 @@ __pycache__/
 .coverage
 htmlcov/
 
+# Olist raw datasets
+data/raw/olits/*.csv
+
+# processed data
+data/processed/*
+
 # Data generated locally (keep source CSVs tracked only if repository policy allows)
 data/processed/
 data/warehouse/

@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Data generated locally (keep source CSVs tracked only if repository policy allows)
+data/processed/
+data/warehouse/
+logs/
+*.db
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store

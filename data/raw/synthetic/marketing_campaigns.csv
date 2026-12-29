@@ -1,0 +1,9 @@
+campaign_id,campaign_name,channel,start_date,budget
+CAM001,New Year,Google Ads,2025-01-01,6128.56
+CAM002,Payday,Meta Ads,2025-02-15,6702.43
+CAM003,Ramadan,TikTok Ads,2025-04-01,9237.35
+CAM004,Mid Year,Email,2025-05-16,4723.5
+CAM005,Back to School,Google Ads,2025-06-30,6170.21
+CAM006,Mega Sale,Meta Ads,2025-08-14,5274.98
+CAM007,Weekend,TikTok Ads,2025-09-28,5784.91
+CAM008,Clearance,Email,2025-11-12,1605.74

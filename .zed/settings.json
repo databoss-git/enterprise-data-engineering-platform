@@ -1,0 +1,14 @@
+{
+  "feature_flags": {
+    "notebooks": true
+  },
+  "lsp": {
+    "pyright": {
+      "settings": {
+        "python": {
+          "pythonPath": "/home/phiton/miniconda3/bin/python"
+        }
+      }
+    }
+  }
+}
